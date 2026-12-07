@@ -42,4 +42,4 @@ In entrambi i casi vale la regola di sempre: l'inserzione porta la persona da qu
 
 Tre domande: il mio prodotto si racconta bene con immagini o video? Chi lo compra lo cerca attivamente, o va convinto? Ho una destinazione (sito o profilo) pronta a trasformare l'interesse in un contatto? Le risposte ti dicono se Meta è lo strumento giusto o se conviene partire altrove.
 
-Gestisco campagne Meta, Google e LinkedIn per aziende di Reggio Emilia, Parma e Modena, e da remoto in tutta Italia. Se vuoi capire quale canale ha senso per quello che vendi, [scrivimi](/#contatti) e ne parliamo senza impegno.
+Gestisco campagne Meta, Google e LinkedIn per aziende di Reggio Emilia, Parma e Modena, e da remoto in tutta Italia. Se hai un'attività nel modenese, [qui parlo di cosa funziona nel tessuto produttivo locale]({% post_url 2026-12-07-sito-web-pubblicita-online-aziende-modena %}). Se vuoi capire quale canale ha senso per quello che vendi, [scrivimi](/#contatti) e ne parliamo senza impegno.
