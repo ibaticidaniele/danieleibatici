@@ -11,7 +11,7 @@ date: 2026-10-16
 
 **Il budget pubblicitario.** Sono i soldi che paghi a Google quando qualcuno clicca sul tuo annuncio. Restano sul tuo account, decidi tu quanto spendere al giorno, puoi cambiarlo o fermare tutto quando vuoi. Nessuno, nemmeno chi gestisce le campagne, dovrebbe poter spendere di più di quello che hai stabilito.
 
-**Il costo di gestione.** È il compenso di chi imposta, controlla e ottimizza le campagne ogni settimana. Va tenuto separato dal budget: diffida di chi ti propone un unico importo "tutto compreso" senza dirti quanto di quei soldi arriva davvero agli annunci.
+**Il costo di gestione.** È il compenso di chi imposta, controlla e ottimizza le campagne ogni settimana. Va tenuto separato dal budget: diffida di chi ti propone un unico importo "tutto compreso" senza dirti quanto di quei soldi arriva davvero agli annunci. ([Qui approfondisco quanto costa un consulente e cosa dovrebbe includere]({% post_url 2026-12-07-quanto-costa-consulente-google-ads-marketing %}).)
 
 Capire questa differenza evita il malinteso più comune: pensare che pagare di più la gestione voglia dire spendere meno in pubblicità, o viceversa.
 
