@@ -3,6 +3,31 @@ layout: post
 title: "Quanto costa un consulente Google Ads (e perché il prezzo più basso spesso è il più caro)"
 description: "Quanto costa un consulente Google Ads o marketing? Come funziona il fee di gestione, cosa include, e perché scegliere solo in base al prezzo ti costa di più nel lungo periodo."
 date: 2026-12-07
+tldr: >
+  Un consulente Google Ads si fa pagare con fee fisso mensile, percentuale sul
+  budget, una tantum per il setup o a risultato: conta la trasparenza e che il
+  compenso resti separato dal budget pubblicitario. Il prezzo più basso è spesso il
+  più caro, perché una gestione scadente brucia il budget, che vale molte volte il
+  fee.
+faq:
+  - q: "Quanto costa un consulente Google Ads?"
+    a: >
+      Non esiste una tariffa unica: dipende da numero e complessità delle campagne,
+      piattaforme coinvolte, frequenza degli interventi e se il lavoro include anche
+      sito, landing page o tracciamento. Il modello più trasparente è un fee mensile
+      fisso, separato dalla spesa pubblicitaria.
+  - q: "Come viene pagato chi gestisce le campagne pubblicitarie?"
+    a: >
+      Con fee fisso mensile, percentuale sul budget pubblicitario, costo una tantum
+      per il setup o a risultato. Nessuno è giusto in assoluto: conta la
+      trasparenza, e il compenso va sempre tenuto separato dal budget, che resta sui
+      tuoi account.
+  - q: "Perché il consulente più economico può costare di più?"
+    a: >
+      Una gestione che costa pochissimo spesso significa campagne impostate una
+      volta e lasciate andare, senza controlli né test. Il risultato è che il budget
+      pubblicitario, molte volte più alto del fee, viene bruciato su click inutili:
+      risparmi sulla voce piccola e perdi su quella grande.
 ---
 
 Una delle domande che ricevo più spesso, insieme a "quanto budget serve", è "quanto costa farsi seguire le campagne da un consulente". È una domanda giusta, ma la risposta dipende da cosa intendi per "costo" — e soprattutto da cosa c'è dentro quel prezzo, perché due preventivi con la stessa cifra possono valere l'uno il doppio dell'altro.

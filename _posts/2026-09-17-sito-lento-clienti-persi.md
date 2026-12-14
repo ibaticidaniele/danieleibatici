@@ -3,6 +3,27 @@ layout: post
 title: "Il tuo sito è lento? Ecco quanto ti costa davvero in clienti persi"
 description: "Pochi secondi di caricamento in più possono dimezzare le conversioni di un sito. Ecco perché la velocità è una delle leve più sottovalutate per vendite e contatti."
 date: 2026-09-17
+tldr: >
+  Pochi secondi di caricamento in più possono far scappare gran parte dei
+  visitatori, soprattutto da mobile. Le cause più comuni sono immagini pesanti,
+  troppi plugin, hosting inadeguato e codice non ottimizzato. Un sito lento alza
+  il costo per acquisizione delle campagne e fa perdere clienti già pagati.
+faq:
+  - q: "Quanto incide la velocità di un sito sulle conversioni?"
+    a: >
+      Molto: più un sito impiega a caricarsi, più alta è la probabilità che il
+      visitatore se ne vada prima di vedere l'offerta. Su mobile, dove arriva gran
+      parte del traffico da campagne, l'effetto è ancora più marcato.
+  - q: "Perché un sito diventa lento?"
+    a: >
+      Le cause più frequenti sono immagini troppo pesanti non ottimizzate, troppi
+      plugin o script di terze parti, un hosting economico sottodimensionato e un
+      codice o template generico che carica più di quanto la pagina mostri.
+  - q: "Un sito lento fa sprecare il budget pubblicitario?"
+    a: >
+      Sì. Se paghi un click e chi arriva se ne va prima che la pagina carichi,
+      quel click è denaro buttato: il costo per acquisizione sale e il ritorno
+      sull'investimento scende, non per colpa della campagna ma del sito.
 ---
 
 Ne ho parlato anche [in un articolo precedente]({% post_url 2026-06-06-perche-le-campagne-non-convertono %}): la maggior parte del budget advertising si brucia sul sito, non sulle campagne. E la causa più comune, quella che nessuno vede a occhio nudo, è la velocità di caricamento.

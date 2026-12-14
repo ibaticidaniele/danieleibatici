@@ -3,6 +3,29 @@ layout: post
 title: "Sito web per artigiani e piccole imprese di Reggio Emilia, Parma e Modena: cosa serve davvero (e cosa no)"
 description: "Un artigiano ha davvero bisogno di un sito web? Cosa serve, quante pagine bastano e come farsi trovare dai clienti di Reggio Emilia, Parma e Modena senza sprecare soldi."
 date: 2026-10-06
+tldr: >
+  Un artigiano non ha sempre bisogno di un sito complesso: bastano 4-5 pagine
+  chiare e veloci, con foto reali dei lavori, la zona servita e un contatto
+  immediato. Il sito non sostituisce il passaparola, lo conferma, e intercetta chi
+  ti cerca su Google senza conoscerti.
+faq:
+  - q: "Un artigiano ha davvero bisogno di un sito web?"
+    a: >
+      Dipende dall'obiettivo, ma serve più di quanto si pensi: chi ti conosce
+      tramite passaparola prima di chiamarti ti cerca su Google, e se non trova
+      nulla qualcuno passa al prossimo nome. Il sito conferma la tua affidabilità e
+      intercetta anche chi non ti conosce ancora.
+  - q: "Quante pagine servono per il sito di una piccola attività?"
+    a: >
+      Quasi sempre bastano 4-5 pagine: home, servizi o lavori, chi sono e contatti.
+      Animazioni elaborate, decine di pagine o un e-commerce quando vendi su
+      preventivo sono costi in più che non portano clienti.
+  - q: "Come farsi trovare dai clienti della propria zona?"
+    a: >
+      Scrivi chiaramente nei titoli e nei testi cosa fai e dove, dedica una pagina
+      a ogni servizio principale e mantieni identici nome, indirizzo e telefono
+      ovunque compaiano online. Con una sede aperta al pubblico aiuta anche la
+      scheda Google Business Profile.
 ---
 
 L'Emilia vive di artigiani e piccole imprese: falegnami, officine meccaniche, ceramisti, laboratori alimentari, impiantisti. Molti lavorano da anni con il passaparola e mi dicono la stessa cosa: "Il lavoro non mi manca, a cosa mi serve un sito?". È una domanda legittima, e la risposta onesta non è "serve sempre". Dipende da cosa vuoi ottenere.

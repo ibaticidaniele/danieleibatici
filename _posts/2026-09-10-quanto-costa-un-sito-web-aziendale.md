@@ -3,6 +3,30 @@ layout: post
 title: "Quanto costa un sito web per un'azienda nel 2026 (e da cosa dipende davvero il prezzo)"
 description: "Il prezzo di un sito web aziendale può variare da poche centinaia a diverse migliaia di euro. Ecco da cosa dipende davvero il costo e come capire cosa serve al tuo progetto."
 date: 2026-09-10
+tldr: >
+  Il prezzo di un sito web aziendale dipende da numero di pagine, design su misura
+  o template, funzionalità richieste, SEO inclusa e chi scrive i testi. Non esiste
+  una cifra unica: diffida di chi dà un prezzo prima di sapere cosa ti serve, e di
+  chi va molto sotto la media senza spiegare cosa non è incluso.
+faq:
+  - q: "Quanto costa un sito web per un'azienda?"
+    a: >
+      Dipende dal progetto. Un sito vetrina semplice con poche pagine si colloca
+      nella fascia più bassa, un sito aziendale strutturato con blog e SEO curata
+      costa di più, un e-commerce o un portale con funzionalità su misura richiede
+      l'investimento maggiore. Il prezzo giusto nasce solo dopo aver capito cosa
+      deve fare il sito.
+  - q: "Da cosa dipende il prezzo di un sito web?"
+    a: >
+      Dal numero di pagine e complessità dei contenuti, dalla scelta tra design su
+      misura o template, dalle funzionalità richieste, dall'inclusione o meno della
+      SEO on-page e dal fatto che i testi li scriva tu o il professionista.
+  - q: "Perché scegliere il preventivo più basso può costare di più?"
+    a: >
+      Un sito che costa poco all'inizio diventa caro se va rifatto dopo un anno
+      perché lento, non ottimizzato o impossibile da aggiornare. Il costo vero
+      include anche quello che perdi se il sito non converte o non è trovabile su
+      Google.
 ---
 
 "Quanto costa un sito web?" è una delle domande che mi sento fare più spesso — ed è anche una delle più difficili a cui rispondere con un numero secco. Il prezzo di un sito dipende da fattori molto diversi tra loro, e capirli prima di chiedere un preventivo ti aiuta a non pagare né troppo né troppo poco.

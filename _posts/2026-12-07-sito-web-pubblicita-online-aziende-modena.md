@@ -3,6 +3,29 @@ layout: post
 title: "Sito web e pubblicità online per le aziende di Modena: cosa funziona nel tessuto produttivo modenese"
 description: "Come si muovono online le PMI di Modena e provincia tra meccanica, ceramica e food. Quando conviene un sito, quando Google Ads e quando Meta, con esempi concreti dal territorio."
 date: 2026-12-07
+tldr: >
+  Nel modenese convivono aziende molto diverse — meccanica B2B, attività locali
+  B2C, produttori food o manifatturieri — e ognuna ha una strategia digitale
+  propria. Per tutte il sito resta la base; poi si sceglie Google per intercettare
+  la domanda, Meta per farsi conoscere, o niente pubblicità finché il sito non è
+  pronto a convertire.
+faq:
+  - q: "Che strategia online serve a un'azienda B2B della meccanica a Modena?"
+    a: >
+      Raramente serve fare volume di contatti: il sito deve dare credibilità e far
+      trovare l'azienda quando un buyer la cerca per nome o per una lavorazione
+      specifica. LinkedIn e Google contano più di Instagram.
+  - q: "Google Ads o Facebook per un'azienda di Modena?"
+    a: >
+      Google quando c'è già una domanda da intercettare, per esempio chi cerca una
+      lavorazione o un servizio nel modenese; Facebook e Instagram quando devi
+      farti conoscere o hai un prodotto visivo da mostrare a un pubblico ampio.
+  - q: "Qual è l'errore più comune delle aziende modenesi online?"
+    a: >
+      Aziende solide con ottimi prodotti e buona reputazione offline che online
+      sono invisibili o ferme a un sito di dieci anni fa. Funziona finché il
+      mercato è fatto di clienti storici, ma un concorrente più bravo a farsi
+      trovare inizia a intercettare i clienti nuovi.
 ---
 
 Modena e la sua provincia non sono un mercato come un altro. Tra la meccanica di precisione, la Motor Valley, il distretto ceramico di Sassuolo e un settore food conosciuto in tutto il mondo, qui convivono aziende molto diverse per dimensione e tipo di cliente. E questo cambia completamente il modo in cui ha senso muoversi online. Chi applica la stessa ricetta a un subfornitore meccanico e a una gastronomia sbaglia strategia per entrambi.

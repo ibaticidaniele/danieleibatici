@@ -3,6 +3,30 @@ layout: post
 title: "Facebook e Instagram Ads per aziende locali: quando funzionano davvero (e quando sono soldi buttati)"
 description: "Meta Ads (Facebook e Instagram) funzionano per un'azienda di Reggio Emilia, Parma o Modena? Quando convengono rispetto a Google Ads e come evitare di sprecare budget."
 date: 2026-11-02
+tldr: >
+  Facebook e Instagram Ads funzionano quando devi creare interesse o farti
+  conoscere, non quando intercetti una domanda già esistente (quello è Google).
+  Rendono bene con prodotti visivi, d'impulso o per il remarketing; sono uno spreco
+  per servizi che si cercano solo nel momento del bisogno o senza materiale visivo.
+faq:
+  - q: "Facebook e Instagram Ads funzionano per un'azienda locale?"
+    a: >
+      Dipende da cosa vendi. Rendono bene con prodotti o servizi visivi, d'impulso o
+      a prezzo accessibile, per farsi conoscere in una zona e per il remarketing.
+      Sono invece poco adatti a servizi che si cercano solo nel momento del bisogno,
+      dove Google funziona meglio.
+  - q: "Qual è la differenza tra Google Ads e Meta Ads?"
+    a: >
+      Su Google le persone cercano attivamente qualcosa e tu intercetti una domanda
+      già esistente; su Facebook e Instagram nessuno sta cercando, quindi sei tu a
+      creare interesse interrompendo chi scorre il feed. Spesso conviene usarli
+      insieme.
+  - q: "Perché non basta usare il tasto 'Metti in evidenza il post'?"
+    a: >
+      Quel pulsante dà accesso a una frazione minima delle possibilità di targeting
+      e ottimizzazione. Le campagne vere si costruiscono dal Gestore Inserzioni,
+      dove scegli l'obiettivo giusto, definisci il pubblico con precisione e misuri
+      cosa succede dopo il click.
 ---
 
 "Ho provato a sponsorizzare un post su Facebook ma non è successo niente." È una delle frasi che sento più spesso. Quasi sempre il problema non è Facebook: è che lo si è usato come se fosse Google, mentre sono due strumenti che rispondono a bisogni diversi. Capire questa differenza è il punto di partenza per non buttare budget.

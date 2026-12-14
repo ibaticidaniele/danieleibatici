@@ -3,6 +3,28 @@ layout: post
 title: "Quanto costa Google Ads per una piccola azienda di Reggio Emilia, Parma o Modena (e quanto budget serve davvero)"
 description: "Quanto costa Google Ads per una piccola azienda? Budget, costo di gestione e come calcolare quanto spendere per ottenere contatti a Reggio Emilia, Parma e Modena."
 date: 2026-10-16
+tldr: >
+  Con Google Ads ci sono due costi distinti: il budget pubblicitario, che paghi a
+  Google e resta sul tuo account, e il costo di gestione del consulente. Quanto
+  spendere si calcola partendo da quanto vale un cliente, non da una cifra scelta a
+  caso. Un budget troppo basso non dà a Google i dati per funzionare.
+faq:
+  - q: "Quanto costa fare Google Ads per una piccola azienda?"
+    a: >
+      Dipende da concorrenza del settore, zona, margine di quello che vendi,
+      stagionalità e obiettivo. Non esiste una cifra giusta per tutti: il criterio
+      corretto è partire da quanto vale un nuovo cliente, non da un budget deciso a
+      caso.
+  - q: "Qual è la differenza tra budget pubblicitario e costo di gestione?"
+    a: >
+      Il budget pubblicitario sono i soldi che paghi a Google per i click e che
+      restano sul tuo account; il costo di gestione è il compenso di chi imposta,
+      controlla e ottimizza le campagne. Vanno sempre tenuti separati.
+  - q: "Perché un budget troppo basso non funziona?"
+    a: >
+      Google ha bisogno di dati per capire a chi mostrare gli annunci. Con una
+      spesa troppo piccola arrivano pochi click e i risultati diventano casuali.
+      Meglio un budget contenuto ma concentrato su un servizio e una zona precisi.
 ---
 
 "Quanto costa fare Google Ads?" è la domanda che mi fanno quasi tutti al primo contatto. La risposta onesta è che dipende, ma non è una risposta vaga: dipende da fattori precisi che puoi capire da solo prima di parlare con qualcuno. Il primo passo è sapere che, quando si parla di costo, in realtà ce ne sono due.
