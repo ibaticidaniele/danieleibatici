@@ -60,4 +60,4 @@ Aziende solide, con prodotti ottimi e una buona reputazione costruita in anni di
 
 Non serve fare tutto subito. Il percorso che consiglio quasi sempre: prima un sito chiaro e veloce, poi il canale pubblicitario giusto per il tuo tipo di cliente, misurando cosa porta contatti reali e non solo click. E, soprattutto, controllare che tutto il percorso funzioni — sito, offerta, velocità di risposta — perché [le campagne rendono solo se non c'è un anello debole]({% post_url 2026-06-06-perche-le-campagne-non-convertono %}).
 
-Seguo di persona aziende di Modena e provincia, oltre che di Reggio Emilia e Parma, e da remoto in tutta Italia. Se vuoi capire cosa ha senso per la tua attività nel mercato modenese, [scrivimi](/#contatti) e ne parliamo senza impegno.
+Seguo di persona aziende di Modena e provincia, oltre che di Reggio Emilia e Parma, e da remoto in tutta Italia. Se invece la tua attività è nel parmense, [qui parlo delle strategie per il territorio di Parma]({% post_url 2026-12-14-sito-web-pubblicita-online-aziende-parma %}). Se vuoi capire cosa ha senso per la tua attività nel mercato modenese, [scrivimi](/#contatti) e ne parliamo senza impegno.
